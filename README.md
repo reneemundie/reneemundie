@@ -22,10 +22,8 @@
 
 
 #### 🌸 ABOUT ME :
-- 🇦🇺 I'm Renée ~ 29 y/o from Melbs, Australia 
-- 👩‍🎓 Computer Sciences Graduate & Aspiring Software Engineer
+- 🇦🇺 I'm Renée ~ 31 y/o from Melbs, Australia 
 - 👩‍💻 I run an ecommerce store [SALT & LEMONS](https://saltnlemons.co) and build myself custom apps
-- 🌏 Remote WFH 
 
 #### 🛠️ LANGUAGES & TOOLS :
 <div>
