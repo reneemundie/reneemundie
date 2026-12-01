@@ -1,38 +1,42 @@
-<div id="header" align="center">
-    <img src="https://github.com/reneemundie/reneemundie/assets/107814515/392bbf2d-aa4d-495d-a99f-7ac4438b7942" width="300"/>
+<div align="center">
+
+<img src="https://github.com/reneemundie/reneemundie/assets/107814515/392bbf2d-aa4d-495d-a99f-7ac4438b7942" width="250" alt="Renée's Bitmoji"/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reneemundie/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/renee.mundie/)
+[![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/reneemundie)
+
+# hey there, i'm Renée! 🌸
+
+
 </div>
 
-<div id="badges" align="center">
-    <a href="https://www.linkedin.com/in/reneemundie/">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://www.facebook.com/renee.mundie/">
-        <img src="https://img.shields.io/badge/Facebook-blue?logo=facebook&logoColor=white" alt="Facebook Badge"/>
-    </a>
-    <a href="https://www.instagram.com/reneemundie">
-        <img src="https://img.shields.io/badge/Instagram-blue?logo=instagram&logoColor=white" alt="Instagram Badge"/>
-    </a>
-</div>
+### 🐛 a little about me
 
-<div id="intro" align="center">
-    <h1>
-      hey there :wave:
-    </h1>
-</div>
+Big fan of science, technology and knowing things for absolutely no reason. Studied psychology to understand humans, then decided I'd rather talk to bots.
 
+### 🦋 CS stuff
 
-#### 🌸 ABOUT ME :
-- 🇦🇺 I'm Renée ~ 31 y/o from Melbs, Australia 
-- 👩‍💻 I run an ecommerce store [SALT & LEMONS](https://saltnlemons.co) and build myself custom apps
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40" />&nbsp;
+<img src="https://cdn.simpleicons.org/shopify/95BF47" width="40" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="40" />&nbsp;
+<img src="https://cdn.simpleicons.org/datadog/632CA6" width="40" />
 
-#### 🛠️ LANGUAGES & TOOLS :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="python" alt="python logo" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="javascript" alt="javascript icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="java" alt="java icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="html" alt="html icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain.svg" title="css" alt="css icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="react" alt="react icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vs code" alt="vs code icon" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/json/json-original.svg" title="json" alt="json icon" width="30" height="30"/>&nbsp;
+*Currently down the observability rabbit hole.*
+
+### 🍋 my little corner of the internet
+
+I also own [SALT & LEMONS](https://saltnlemons.co), an online homewares store and my very own creative and technical playground.
+
+You can find all my ecommerce-related development over at [@saltnlemons](https://github.com/saltnlemons).
+
+---
+
+<div align="center">
+
+*It ain't much, but it's honest work.* 🌾
+
 </div>
